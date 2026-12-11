@@ -28,6 +28,7 @@ De Renovate GitHub App moet op de repo geïnstalleerd zijn
 | Patch, minor, digest: automerge als **alle** CI-checks groen zijn | Actueel blijven zonder klikken |
 | Majors: eigen PR, nooit automerge | Daar fixen we wat breekt |
 | Pas na 1 dag (`minimumReleaseAge`) | Een gekaapte release wordt vaak binnen uren ontdekt en ingetrokken; één dag wachten vangt de meeste, zonder ver achter te lopen |
+| Zonder release-datum geen wachttijd (`minimumReleaseAgeBehaviour: timestamp-optional`) | Docker-digests, pins en lockfile-onderhoud hebben geen release-datum; met de standaard `timestamp-required` blijft hun `renovate/stability-days`-check eeuwig op *pending* en mergen ze nooit |
 | Security-fixes (OSV): direct, buiten schema, automerge | Een bekende CVE wacht niet op maandag |
 | Lockfile-onderhoud maandelijks (de 1e, voor 7:00) | Ververst ook transitieve afhankelijkheden; een kwetsbare transitieve dependency komt via de security-regel toch direct |
 | `rangeStrategy: bump` | `package.json`, `go.mod` en Terraform-constraints laten zien wat er echt draait |

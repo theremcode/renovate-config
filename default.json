@@ -13,6 +13,7 @@
   "rebaseWhen": "conflicted",
   "rangeStrategy": "bump",
   "minimumReleaseAge": "1 day",
+  "minimumReleaseAgeBehaviour": "timestamp-optional",
   "internalChecksFilter": "strict",
   "prHourlyLimit": 0,
   "prConcurrentLimit": 10,
